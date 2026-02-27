@@ -1,1 +1,1 @@
-# Nordic-Fitness
+# Nordic Fitness

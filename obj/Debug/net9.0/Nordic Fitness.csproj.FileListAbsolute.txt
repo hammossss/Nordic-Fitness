@@ -1,0 +1,14 @@
+C:\Users\Hammodi\Downloads\Systemutvecklare\Övningar\vecka 2 övn\Generisk\Nordic Fitness\bin\Debug\net9.0\Nordic Fitness.exe
+C:\Users\Hammodi\Downloads\Systemutvecklare\Övningar\vecka 2 övn\Generisk\Nordic Fitness\bin\Debug\net9.0\Nordic Fitness.deps.json
+C:\Users\Hammodi\Downloads\Systemutvecklare\Övningar\vecka 2 övn\Generisk\Nordic Fitness\bin\Debug\net9.0\Nordic Fitness.runtimeconfig.json
+C:\Users\Hammodi\Downloads\Systemutvecklare\Övningar\vecka 2 övn\Generisk\Nordic Fitness\bin\Debug\net9.0\Nordic Fitness.dll
+C:\Users\Hammodi\Downloads\Systemutvecklare\Övningar\vecka 2 övn\Generisk\Nordic Fitness\bin\Debug\net9.0\Nordic Fitness.pdb
+C:\Users\Hammodi\Downloads\Systemutvecklare\Övningar\vecka 2 övn\Generisk\Nordic Fitness\obj\Debug\net9.0\Nordic Fitness.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Hammodi\Downloads\Systemutvecklare\Övningar\vecka 2 övn\Generisk\Nordic Fitness\obj\Debug\net9.0\Nordic Fitness.AssemblyInfoInputs.cache
+C:\Users\Hammodi\Downloads\Systemutvecklare\Övningar\vecka 2 övn\Generisk\Nordic Fitness\obj\Debug\net9.0\Nordic Fitness.AssemblyInfo.cs
+C:\Users\Hammodi\Downloads\Systemutvecklare\Övningar\vecka 2 övn\Generisk\Nordic Fitness\obj\Debug\net9.0\Nordic Fitness.csproj.CoreCompileInputs.cache
+C:\Users\Hammodi\Downloads\Systemutvecklare\Övningar\vecka 2 övn\Generisk\Nordic Fitness\obj\Debug\net9.0\Nordic Fitness.dll
+C:\Users\Hammodi\Downloads\Systemutvecklare\Övningar\vecka 2 övn\Generisk\Nordic Fitness\obj\Debug\net9.0\refint\Nordic Fitness.dll
+C:\Users\Hammodi\Downloads\Systemutvecklare\Övningar\vecka 2 övn\Generisk\Nordic Fitness\obj\Debug\net9.0\Nordic Fitness.pdb
+C:\Users\Hammodi\Downloads\Systemutvecklare\Övningar\vecka 2 övn\Generisk\Nordic Fitness\obj\Debug\net9.0\Nordic Fitness.genruntimeconfig.cache
+C:\Users\Hammodi\Downloads\Systemutvecklare\Övningar\vecka 2 övn\Generisk\Nordic Fitness\obj\Debug\net9.0\ref\Nordic Fitness.dll

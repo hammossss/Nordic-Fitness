@@ -1,0 +1,98 @@
+﻿
+<!doctype html>
+<html lang="sv">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Nordic Fitness – Skapa medlemskap</title>
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="script.js"></script>
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container">
+            <nav class="nav" aria-label="Huvudnavigering">
+                <a class="brand" href="index.html">Nordic Fitness</a>
+                <a class="nav-link" href="index.html">Medlemskap</a>
+                <a class="nav-link" href="components.html">Components</a>
+
+                <button class="btn btn-ghost" type="button" data-theme-toggle aria-pressed="false">
+                    Växla tema
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section aria-labelledby="create-title">
+            <a class="link" href="index.html">← Tillbaka</a>
+            <h1 id="create-title">Skapa medlemskap</h1>
+            <p class="muted">Fyll i dina uppgifter.</p>
+
+            <section class="two-col">
+                <article class="card">
+                    <h2>Formulär</h2>
+
+                    <form class="form" action="#" method="post">
+                        <div class="field">
+                            <label for="fullName">Namn</label>
+                            <input id="fullName" name="fullName" type="text" required />
+                        </div>
+
+                        <div class="field">
+                            <label for="email">E-post</label>
+                            <input id="email" name="email" type="email" required />
+                        </div>
+
+                        <div class="field">
+                            <label for="plan">Plan</label>
+                            <select id="plan" name="plan" required>
+                                <option value="basic">Basic (299 kr/mån)</option>
+                                <option value="flex">Flex (399 kr/mån)</option>
+                                <option value="premium">Premium (499 kr/mån)</option>
+                            </select>
+                        </div>
+
+                        <div class="field">
+                            <label for="terms">
+                                <input id="terms" name="terms" type="checkbox" required />
+                                Jag accepterar villkoren
+                            </label>
+                        </div>
+
+                        <button class="btn btn-primary" type="submit">Skapa medlemskap</button>
+                    </form>
+                </article>
+
+                <aside class="card" aria-label="Bekräftelse">
+                    <h2>Bekräftelse (mock)</h2>
+                    <p class="muted">
+                        I en riktig app skulle detta komma från servern.
+                    </p>
+
+                    <p><strong>Status:</strong> Aktivt</p>
+                    <p><strong>Medlems-id:</strong> NF-1001</p>
+                    <p><strong>Startdatum:</strong> 2026-02-27</p>
+
+                    <hr class="divider" />
+
+                    <h3>Use Case steg</h3>
+                    <ol>
+                        <li>Välj plan</li>
+                        <li>Fyll i formulär</li>
+                        <li>Skapa medlemskap</li>
+                        <li>Se bekräftelse</li>
+                    </ol>
+                </aside>
+            </section>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <small class="muted">Nordic Fitness · UC-01</small>
+        </div>
+    </footer>
+</body>
+</html>

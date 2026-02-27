@@ -1,0 +1,20 @@
+
+@startuml
+title UC-01 Skapa medlemskap - Aktivitetsdiagram
+
+start
+:Visa planer;
+:Guest väljer plan;
+:Visa formulär;
+:Guest fyller i namn + e-post;
+if (Villkor accepterade och fält ifyllda?) then (Ja)
+  :Skapa medlemskap;
+  :Visa bekräftelse (Aktivt);
+else (Nej)
+  :Visa felmeddelande;
+endif
+stop
+
+@enduml
+
+
